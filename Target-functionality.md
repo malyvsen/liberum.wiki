@@ -4,7 +4,7 @@ These are the actions that our app will be able to do:
 ### Logging in
 A user provides their username and password (they also have a list of usernames that were recently logged into to choose from). If the password correctly generates the public key associated with that username, they are logged in; otherwise, an error message is shown.
 
-## Creating an account
+### Creating an account
 A user provides their desired username, their account is immediately locally created. A password is generated and shown to the user, together with a warning ("do not share this password with anyone"). The user is automatically logged in.
 
 
