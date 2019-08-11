@@ -1,4 +1,3 @@
-# lastID
 We are creating a decentralized identity verification system, inspired by Bitcoin and the lot.
 
 ## Business & Management
