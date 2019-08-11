@@ -1,0 +1,17 @@
+# lastID
+We are creating a decentralized identity verification system, inspired by Bitcoin and the lot.
+
+## Business & Management
+* Target functionality
+* Use cases
+
+## Development
+Development is loosely divided into backend and frontend.
+### Backend
+* Trust allocation algorithm
+* Cryptography
+* Wireless communication
+### Frontend
+* UX design
+* Graphic design
+* Animation
