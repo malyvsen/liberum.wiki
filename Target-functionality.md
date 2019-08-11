@@ -20,7 +20,7 @@ Two users both press the "sync" button in the app. Their devices then attempt ev
 ### Trust allocation
 A user enters the username of someone whose trust status they want to check in a search box. In the search results, they see matching usernames, together with their public keys. Once they select an account whose trust they want to calculate, a trust rating between 0 and 1 is calculated and displayed on a color-coded scale showing suggested interpretations ("trustworthy", "meh", "shady").
 
-## Account verification
+### Account verification
 A user types in an account name in a search box similar to the trust allocation one. They are then able to verify that another user is indeed the owner of the account they searched for. That other user must actively agree to be verified. This can also be done over long distances, eg. similarly to "log in with Google".
 
 
