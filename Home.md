@@ -1,7 +1,7 @@
 We are creating a decentralized identity verification system, inspired by Bitcoin and the lot.
 
 ## Business & Management
-* Target functionality
+* [Target functionality](https://github.com/malyvsen/last-id/wiki/Target-functionality)
 * Use cases
 
 ## Development
