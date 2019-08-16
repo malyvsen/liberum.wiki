@@ -1,4 +1,4 @@
-## Engine
+## Graph
 * accounts
 * currentAccount
     * read-only
@@ -34,14 +34,13 @@
     * a few thousand bytes
 * verify()
 
-## Key
-* data
-* encrypt(bytes)
+## KeyPair
+* privateKey
+* publicKey
 * fromPassword(password)
     * class method
-    * returns pair: public, private
 
 ## Password
 * random(seed, length=12)
-* passwordCharacters
-    * list of all characters that can appear in passwords
+* text
+* allowedCharacters
