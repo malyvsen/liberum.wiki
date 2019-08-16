@@ -6,7 +6,7 @@ We are creating a decentralized identity verification system, inspired by Bitcoi
 
 ## Development
 Development is loosely divided into backend and frontend.
-### Backend
+### [Backend](https://github.com/malyvsen/last-id/wiki/Backend-documentation)
 * Trust allocation algorithm
 * Cryptography
 * Wireless communication
