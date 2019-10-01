@@ -9,11 +9,11 @@ This process is equivalent to sampling from a uniform distribution over only num
 ## Proof
 Consider the cases for n modulo 6:
 
-n mod 6            | 0 | 1 |    2     |    3     |    4     | 5
-:-----------------:|:-:|:-:|:--------:|:--------:|:--------:|:-:
-`primify(n)`       |n⊕1|n⊕0|   n⊕3    |   n⊕2    |   n⊕7    |n⊕0
-equivalent         |n+1| n |n+3 OR n-1|n+2 OR n-2|n+7 OR n-5| n
-`primify(n)` mod 6 | 1 | 1 | 1  OR  5 | 5  OR  1 |    5     | 5
+n mod 6            | 0 | 1 |    2     |    3     | 4 | 5
+:-----------------:|:-:|:-:|:--------:|:--------:|:-:|:-:
+`primify(n)`       |n⊕1|n⊕0|   n⊕3    |   n⊕2    |n⊕1|n⊕0
+equivalent         |n+1| n |n+3 OR n-1|n+2 OR n-2|n+1| n
+`primify(n)` mod 6 | 1 | 1 | 1  OR  5 | 5  OR  1 | 5 | 5
 
 All the ORs in the table refer to a 50/50 split depending on the value of a single bit in n.
 
