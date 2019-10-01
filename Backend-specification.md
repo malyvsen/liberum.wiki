@@ -22,7 +22,7 @@ The fields in **bold** are created with the intention of use in frontend.
 * constructor(accounts, validFrom)
     * is not valid initially, needs to be signed
 * **accounts**
-* addSignatures(signatures)
+* addSignature(account, signature)
     * signatures should be a dictionary of {publicKey: signature}
     * throws error if forged signature encountered
 * **valid**
