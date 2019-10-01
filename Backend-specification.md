@@ -8,6 +8,8 @@ The fields in **bold** are created with the intention of use in frontend.
 * merge(graph)
     * merge information from another graph
     * throws errors on conflicts / invalid information
+* **getTrustOf(account)**
+    * number between 0 and 1
 
 ## Account
 * **name**
@@ -15,8 +17,6 @@ The fields in **bold** are created with the intention of use in frontend.
 * unlock(password)
 * **links**
     * list of Link objects, some of which may be invalid (eg. expired)
-* **getTrustOf(account)**
-    * number between 0 and 1
 
 ## Link
 * constructor(accounts, validFrom)
