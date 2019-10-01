@@ -12,6 +12,7 @@ The fields in **bold** are created with the intention of use in frontend.
 ## Account
 * **name**
 * **key**
+* unlock(password)
 * **links**
     * list of Link objects, some of which may be invalid (eg. expired)
 * **getTrustOf(account)**
