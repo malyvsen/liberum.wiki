@@ -17,7 +17,6 @@ The fields in **bold** are created with the intention of use in frontend.
     * list of Link objects, some of which may be invalid (eg. expired)
 * **getTrustOf(account)**
     * number between 0 and 1
-* sign(text)
 
 ## Link
 * constructor(accounts, validFrom)
