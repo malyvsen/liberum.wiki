@@ -1,5 +1,5 @@
 The following are screens that the standard application displays.
-* Start screen
+* Landing screen
   * Log in
     * User is asked to provide account name, with the last used name being pre-filled
     * Depending on whether the provided account name has been used on the device, one of two additional components appears:
