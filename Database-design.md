@@ -10,8 +10,10 @@ List of accounts that can be logged into on this device. Primary key: `fingerpri
 # Who-knows-whom
 Primary key: `owner`-`known` pairs (each is unique).
 * `owner`
+    * a loggable account
     * foreign key -`fingerprint` from `Accounts`
 * `known`
+    * an account whose existence is acknowledged by the `owner`
     * foreign key -`fingerprint` from `Accounts`
 
 # `accounts`
@@ -34,5 +36,9 @@ List of all edges in all networks. Primary key: `ownerFingerprint`-`fingerprint1
 * `fingerprint2`
     * fingerprint of the other connected account
     * foreign key - `fingerprint` from `accounts`
+* `signature1`
+    * cryptographic signature of the account corresponding to `fingerprint1`
+* `signature2`
+    * like `signature1`
 * `validFrom`
     * date on which link was created (needed because links expire after a while)
