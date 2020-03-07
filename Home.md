@@ -9,6 +9,7 @@ Development is loosely divided into backend and frontend.
 ### [Backend](../wiki/Backend-specification)
 * Trust allocation algorithm
 * Cryptography
+* [Database design](../wiki/Database-design)
 * Wireless communication
 ### Frontend
 * [UX design](../wiki/UX-design)
