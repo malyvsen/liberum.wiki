@@ -2,7 +2,7 @@
 The "backend manager" - an instance of `Network` is created when a user logs in and persists until they log out.
 * _static_ `loggableAccounts`
     * list of accounts that can be logged into
-* _constructor_ `create(account, password)`
+* _constructor_ `Network(account)`
     * creates a new network
 * _constructor_ `logIn(account, password)`
     * loads a saved `Network` from local storage
